@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Nuevo Alumno</title>
+    <meta charset="UTF-8" />
+    <meta name="description" description="Agrega un nuevo alumno." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="./index.html">Inicio</a>
+        <a href="./perfil.html">Perfil</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <form>
+          <div>
+            <p>Nombre Completo</p>
+            <input
+              type="text"
+              name="nombre"
+              id="nombre"
+              type="text"
+              placeholder="Ej. Naruto Uzumaki"
+            />
+
+            <p>Instrumento</p>
+            <button class="btn" id="btn-instrument">Guitarra</button>
+            <button class="btn" id="btn-instrument">Piano</button>
+
+            <p>Dia de la clase</p>
+            <input type="date" name="fecha" id="fecha" />
+
+            <p>Horario de la clase</p>
+            <input type="time" />
+          </div>
+          <div>
+            <a href="./index.html"
+              ><button class="btn" id="btn-save">Guardar Alumno</button></a
+            >
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 MusicPlans. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
