@@ -13,6 +13,7 @@
   --bg--card: #111827;
   --bg-secondary: #1F2937;
   --bordes--divisores: #243554;
+  --bg--form: #111827;
    /* Acentos de interaccion */
   --primary: #00C2D1;
   --secondary: #4C1D95;
@@ -49,7 +50,7 @@
 
 body {
   font-family: system-ui;
-  background-color: var(--bg-body); 
+  background: linear-gradient(135deg, var(--bg-body) 0%, var(--bg--card) 100%); 
   color: var(--text-body);
   min-height: 100vh;
   display: flex;
@@ -115,11 +116,66 @@ p {
 
 
 
+/*HEADER INDEX */ 
+header {
+  padding: 1rem;
+}
+
+
+
+
+main {
+  flex: 1;
+}
+
+
+
+
+
+main>section:nth-child(1){
+  padding: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+
+
+footer {
+  text-align: center;
+}
+
+
+
+
+/*SECCION FORMULARIO*/
+
+form {
+  max-width: 42rem;
+  width: 100%;
+  margin: 0 auto;
+  padding-inline: 1rem;
+}
+
+form>div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--bg--form);
+  border-radius: 10%;
+
+  p {
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.1rem;
+  }
+}
+
+
+
 /*TARJETAS*/
 
 .students-listings {
   
-
   .student-listing-card {
     background-color: var(--bg--card);
     box-shadow: 0 0 20px -5px rgba(0, 194, 209, 0.3);
@@ -148,10 +204,20 @@ p {
     &:last-child {
       border-bottom: none;
     }
- }
+  }
 }
 
 
+.new-student-card{
+  background-color: var(--bg--card);
+  border-radius: 0.5rem;
+  padding: 1.2rem 1rem;
+  margin: 10px;
+  border: 2px dashed rgba(0, 194, 209, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 /*BOTONES*/
 .btn{
   border-radius: 0.3rem;
@@ -160,9 +226,17 @@ p {
 
 
 #btn-new-student{
-  background-color: var(--primary);
+  position: fixed;
+  bottom: 2rem;
+  right: 1.5rem;
+  color: var(--primary);
+  transition: color 0.3s;
 }
 
+
+#btn-new-student:hover{
+  color: var(--success);
+}
 
 #btn-new-class{
   font-size: 1rem;

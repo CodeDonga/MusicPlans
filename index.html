@@ -3,6 +3,7 @@
   <head>
     <title>MusicPlans</title>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
       content="Registra tus clases de musica y planifica para tus alumnos."
@@ -70,18 +71,50 @@
             <span>🎹</span>
             <div>
               <h2>Tia Ale</h2>
-              <small>📅 Jueves · 19:30hs</small>
+              <small>📅 Lunes · 18:30hs</small>
               <a href="./perfil.html">Ver Perfil</a>
             </div>
             <hr />
           </div>
         </article>
 
-        <div>
-          <a href="./agregar-alumno.html">
-            <button id="btn-new-student" class="btn">Agregar Alumno</button>
-          </a>
-        </div>
+        <article class="new-student-card">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="icon icon-tabler icons-tabler-outline icon-tabler-user-plus"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+            <path d="M16 19h6" />
+            <path d="M19 16v6" />
+            <path d="M6 21v-2a4 4 0 0 1 4 -4h4" />
+          </svg>
+
+          <h2>Agregar Alumno</h2>
+          <p>Agrega un alumno nuevo dentro de la app</p>
+        </article>
+        <a href="./agregar-alumno.html" id="btn-new-student"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="50"
+            height="50"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            class="icon icon-tabler icons-tabler-filled icon-tabler-circle-plus"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path
+              d="M4.929 4.929a10 10 0 1 1 14.141 14.141a10 10 0 0 1 -14.14 -14.14m8.071 4.071a1 1 0 1 0 -2 0v2h-2a1 1 0 1 0 0 2h2v2a1 1 0 1 0 2 0v-2h2a1 1 0 1 0 0 -2h-2v-2z"
+            /></svg
+        ></a>
       </section>
     </main>
     <footer>
