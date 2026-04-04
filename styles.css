@@ -138,7 +138,13 @@ main {
 
 
 main>section:nth-child(1){
-  padding: 2rem 0.5rem;
+  padding: 2rem 0.1rem;
+}
+
+main>section:nth-child(1) p {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.5rem 0rem 0.8rem 0rem;
 }
 
 
@@ -160,14 +166,14 @@ form {
   background: var(--bg-form);
   max-width: 42rem;
   gap: 2rem;
+  border: 1px solid rgba(0, 194, 209, 0.06);
   border-radius: 2rem;
-  padding: 3rem 2rem 2rem 2rem;
-  padding-inline: 2rem;
+  padding: 3.5rem 1.5rem 0.1rem 1.5rem;
   width: 100%;
   margin: 0 auto;
-  padding-inline: 1rem;  
   position: relative;
   overflow: hidden;
+
 }
 
 .form-glow {
@@ -192,9 +198,12 @@ form>div{
 }
 
 form > div p {
+  color: var(--text-body);
+  font-size: 13px;
+  font-weight: 700;
   text-transform: uppercase;
-    font-weight: 600;
-    letter-spacing: 0.1rem;
+  letter-spacing: 0.08rem;
+  padding: 1rem 1.3rem 0rem 1.3rem;
 }
 
 form > button {
@@ -203,17 +212,16 @@ form > button {
 
 .instruments {
   display: grid;
-  grid-template-columns: 1fr 1fr ;
-  
+  grid-template-columns: 1fr 1fr;
 }
 
 .form-input{
   background: var(--inputs-bg);
   color: var(--text-muted);
   margin: 1rem;
-  padding: 0.5rem;
-  border: none;
-  border-radius: 0.5rem;
+  padding: 1.3rem 1rem 1.3rem 1rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.65rem;
 }
 
 .form-input::placeholder {
@@ -287,17 +295,18 @@ form a {
 
 /*BOTONES*/
 .btn-instrument {
+  border: 2px solid transparent;
   border-radius: 1rem;
   padding: 2rem 1rem;
-  margin: 1rem 0.5rem 2rem;
+  margin: 1rem 0.5rem 1rem;
   width: 1fr;
-  height: 12rem;
+  height: 9.3rem;
   color: var(--text-body);
-  background: var(--bg-secondary);
+  background: var(--bg-body);
 }
 
 .btn-instrument.selected {
-  border: 2px solid var(--hover);
+  border: 1.5px solid var(--hover);
   box-shadow: 0 0 15px rgba(0, 194, 209, 0.4);
 }
 
@@ -346,11 +355,19 @@ form a {
 
 
 #btn-save {
-  margin-top: 2rem;
-  width: 100%;
+  margin: 2rem 1rem;
+  width: calc(100% - 2rem);
+  height: 4rem;
+  border: none;
   border-radius: 2rem;
   background-color: var(--primary);
   align-self: center;
+  font-family: inherit;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+  box-shadow: 0 0 15px rgba(0, 194, 209, 0.7); /*Luz*/
+
 }
 
 #btn-save:hover{
