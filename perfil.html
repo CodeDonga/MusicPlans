@@ -2,7 +2,7 @@
 <html lang="es">
   <head>
     <title>Perfil del Alumno</title>
-    <meta charset="UTF-9"/>
+    <meta charset="UTF-8"/>
     <meta name="" description="Accede al perfil de tus alumnos edita o elimina el perfil. En esta seccion puedes agregar tus clases" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./styles.css" />
@@ -17,25 +17,58 @@
     </nav>
   </header>
 
-  <main>
-    <article>
-      <h1>Benjamin</h1>
-      <h3>Guitarra</h3>
-      <p>Miercoles · 20:30 </p>
+  <main class="main-profile">
+    <section class="student-profile">
+      <img class="perfil-hombre" src="./Assets/student-man.png" alt="" />
         <div>
-          <button class="btn" id="btn-edit">Editar</button>
-          <button class="btn" id="btn-drop">Eliminar</button>
+          <h1>Benjamin</h1>
+          <h3>Guitarra Acustica</h3>
+          <p>Proxima clase: Miercoles 20:30 - 21:30</p>
         </div>
-    </article>
-    <article>
-      <h2>Registro de clases</h2>
+
+        <div>
+          <button class="btn" id="btn-edit-student">Editar</button>
+          <button class="btn" id="btn-drop-student">Eliminar</button>
+        </div>
+
+    </section>
+    <section class="planification-listings">
       <div>
-        <button class="btn" id="btn-new-class">Agregar clase</button>
+        <h2>Registro de clases</h2>
+        <button class="btn" id="btn-new-class"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-circle-plus"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4.929 4.929a10 10 0 1 1 14.141 14.141a10 10 0 0 1 -14.14 -14.14m8.071 4.071a1 1 0 1 0 -2 0v2h-2a1 1 0 1 0 0 2h2v2a1 1 0 1 0 2 0v-2h2a1 1 0 1 0 0 -2h-2v-2z" /></svg>Agregar clase</button>
       </div>
-    </article>
-    <article>
-      
-    </article>
+
+      <article class="student-planification-card">
+        <div class="card-row">
+          <div class="card-row-header">
+            <small>17 Noviembre, 2026</small>
+            <h2>Clase #1</h2> 
+          </div>
+
+          <button class="btn-status">Completada</button>
+        </div>        
+
+        <div class="card-row">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="var(--secondary)" d="M7 6a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v2a1 1 0 0 1-.999 1zm10 0a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v2a1 1 0 0 1-.999 1z" opacity="0.5"/><path fill="currentColor" d="M19 4h-1v1a1 1 0 0 1-2 0V4H8v1a1 1 0 0 1-2 0V4H5a3 3 0 0 0-3 3v2h20V7a3 3 0 0 0-3-3"/><circle cx="7" cy="13" r="1" fill="currentColor"/><circle cx="7" cy="17" r="1" fill="currentColor"/><circle cx="12" cy="13" r="1" fill="currentColor"/><circle cx="12" cy="17" r="1" fill="currentColor"/><circle cx="17" cy="13" r="1" fill="currentColor"/><circle cx="17" cy="17" r="1" fill="currentColor"/><path fill="currentColor" d="M2 9v10a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V9zm5 9a1 1 0 1 1 0-2a1 1 0 0 1 0 2m0-4a1 1 0 1 1 0-2a1 1 0 0 1 0 2m5 4a1 1 0 1 1 0-2a1 1 0 0 1 0 2m0-4a1 1 0 1 1 0-2a1 1 0 0 1 0 2m5 4a1 1 0 1 1 0-2a1 1 0 0 1 0 2m0-4a1 1 0 1 1 0-2a1 1 0 0 1 0 2" opacity="0.5"/></svg>
+
+          <div>
+            <h3>Planificaccion</h3>
+            <p>Progreso excelente en acordes con cejillo. Practica de acordes maj 7 con 11#.</p>
+          </div>
+          
+        </div>
+
+        <div class="card-row">  
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-barbell"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M2 12h1" /><path d="M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2" /><path d="M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1" /><path d="M9 12h6" /><path d="M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1" /><path d="M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2" /><path d="M22 12h-1" /></svg>
+          <div>     
+            <h3>Tareas</h3>
+            <p>Practicar digitacion de Gmaj7#11</p>
+          </div>   
+        </div>
+
+      </article>
+    </section>
+
   </main>
   <footer>
     <p>&copy; 2026 MusicPlans. Todos los derechos reservados.</p>
