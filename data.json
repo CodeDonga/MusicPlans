@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Benjamin",
+    "instrument": "Guitarra",
+    "day": "Miercoles",
+    "time": "20:30 — 21:30",
+    "whatsapp": "56953986076"
+  },
+
+
+
+  {
+    "name": "Tia Ale",
+    "instrument": "Piano",
+    "day": "Lunes",
+    "time": "18:30 — 19:30",
+    "whatsapp": "56991285944"
+  },
+
+
+  {
+    "name": "Viviana",
+    "instrument": "Guitarra",
+    "day": "Jueves",
+    "time": "19:30 — 20:30",
+    "whatsapp": "56982455886"
+  }
+]
