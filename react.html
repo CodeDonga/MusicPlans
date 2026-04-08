@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <title>MusicPlans</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Registra tus clases de musica y planifica para tus alumnos."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <script type="module">
+      import React from "https://esm.sh/react?dev";
+      import ReactDom from "https://esm.sh/react-dom/client?dev";
+
+      window.React = React;
+      window.ReactDom = ReactDom;
+    </script>
+
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+      function StudentCard({ name, instrument, day, time }) {
+        return (
+          <article className="student-listing-card">
+            <div>
+              <span>{instrument}</span>
+              <h2>{name}</h2>
+              <p>
+                {day} - {time}
+              </p>
+            </div>
+          </article>
+        );
+      }
+
+      function App() {
+        return <div className="student-listings"></div>;
+      }
+
+      const rootEl = document.querySelector(
+        "MetalProgresivoVegetarianoBailable",
+      );
+      const root = ReactDom.createRoot(rootEl);
+      root.render(<App />);
+    </script>
+  </head>
+
+  <body>
+    <header>
+      <h1>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="icon icon-tabler icons-tabler-filled icon-tabler-school"
+        >
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path
+            d="M19 13.431v2.569c0 2.398 -3.205 4 -7 4s-7 -1.602 -7 -4v-2.569l5.886 2.354a3 3 0 0 0 2.011 .078l.217 -.078zm2 -2.955l-8.629 3.452a1 1 0 0 1 -.742 0l-10 -4c-.839 -.335 -.839 -1.521 0 -1.856l10 -4a1 1 0 0 1 .245 -.064l.126 -.008l.126 .008a1 1 0 0 1 .245 .064l10.032 4.013l.108 .055l.099 .068l.088 .076l.075 .082l.035 .044l.073 .115l.052 .115l.034 .102l.025 .135l.006 .058l.002 6.065a1 1 0 0 1 -2 0z"
+          />
+        </svg>
+        MusicPlans
+      </h1>
+
+      <nav>
+        <a href="./index.html">Inicio</a>
+        <a href="./perfil.html">Alumnos</a>
+      </nav>
+    </header>
+    <main class="main-index">
+      <section>
+        <small>GESTION DE TALENTO</small>
+        <h1>Estudiantes</h1>
+      </section>
+
+      <section>
+        <div class="MetalProgresivoVegetarianoBailable"></div>
+
+        <article class="new-student-card">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="icon icon-tabler icons-tabler-outline icon-tabler-user-plus"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+            <path d="M16 19h6" />
+            <path d="M19 16v6" />
+            <path d="M6 21v-2a4 4 0 0 1 4 -4h4" />
+          </svg>
+
+          <h2>Agregar Alumno</h2>
+          <p>Agrega un alumno nuevo dentro de la app</p>
+        </article>
+        <a href="./agregar-alumno.html" id="btn-new-student"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="50"
+            height="50"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            class="icon icon-tabler icons-tabler-filled icon-tabler-circle-plus"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path
+              d="M4.929 4.929a10 10 0 1 1 14.141 14.141a10 10 0 0 1 -14.14 -14.14m8.071 4.071a1 1 0 1 0 -2 0v2h-2a1 1 0 1 0 0 2h2v2a1 1 0 1 0 2 0v-2h2a1 1 0 1 0 0 -2h-2v-2z"
+            /></svg
+        ></a>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 MusicPlans. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>

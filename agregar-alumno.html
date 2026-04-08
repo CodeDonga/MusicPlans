@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" description="Agrega un nuevo alumno." />
     <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./main.js"></script>
   </head>
   <body>
     <header>
@@ -45,8 +46,8 @@
             <p>Nombre Completo</p>
             <input
               type="text"
-              name="nombre"
-              id="nombre"
+              name="name"
+              id="name"
               type="text"
               placeholder="Ej. Miles Davis"
               class="form-input"
@@ -55,7 +56,12 @@
             <p>Instrumento</p>
 
             <div class="instruments">
-              <button class="btn-instrument" id="btn-instrument" type="button">
+              <button
+                class="btn-instrument"
+                id="btn-instrument"
+                type="button"
+                value="guitarra"
+              >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="42"
@@ -73,7 +79,12 @@
                 </svg>
                 Guitarra
               </button>
-              <button class="btn-instrument" id="btn-instrument" type="button">
+              <button
+                class="btn-instrument"
+                id="btn-instrument"
+                type="button"
+                value="piano"
+              >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="42"
@@ -89,12 +100,14 @@
               </button>
             </div>
             <p>Dia de clase</p>
-            <input type="date" name="fecha" id="fecha" class="form-input" />
+            <input type="date" name="fecha" id="day" class="form-input" />
 
             <p>Hora de clase</p>
-            <input type="time" class="form-input" />
+            <input type="time" id="time" class="form-input" />
             <a href="./index.html"
-              ><button class="btn" id="btn-save">Guardar Alumno</button></a
+              ><button class="btn" id="btn-save-student">
+                Guardar Alumno
+              </button></a
             >
           </div>
         </form>

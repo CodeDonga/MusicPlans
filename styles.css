@@ -548,7 +548,7 @@ form a {
 
 
 
-#btn-save {
+#btn-save-student {
   margin: 2rem 1rem;
   width: calc(100% - 2rem);
   height: 4rem;
@@ -564,7 +564,7 @@ form a {
 
 }
 
-#btn-save:hover {
+#btn-save-student:hover {
   background: var(--hover);
 }
 
